@@ -1,21 +1,21 @@
-# Hono HTTP Benchmark
+# Hono HTTP 벤치마크
 
-HTTP performance benchmarking tool that compares main vs current versions.
+main과 현재 버전의 HTTP 성능을 비교합니다.
 
-## Usage
+## 사용법
 
-### In Pull Requests
+### 풀 리퀘스트
 
-HTTP benchmarks are automatically run for each pull request and results are commented on the PR.
+풀 리퀘스트마다 자동으로 측정하고 결과를 댓글로 남깁니다.
 
-### Local Development
+### 로컬 개발
 
 ```bash
 cd benchmarks/http-server
 bun run benchmark.ts
 ```
 
-## Prerequisites
+## 사전 준비
 
 - Bun v1.0+
-- bombardier (`brew install bombardier` on macOS)
+- bombardier(macOS에서 `brew install bombardier`)
