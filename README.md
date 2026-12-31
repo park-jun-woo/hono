@@ -156,3 +156,7 @@ MIT 라이선스로 배포합니다. [LICENSE](LICENSE)를 참고하세요.
 ### TypeScript에서 F1을 적용한 방법
 
 모듈 구조를 유지하려고 추가 `function` 선언을 `const` 화살표 함수로 바꿨습니다. filefunc의 TypeScript 파서 `ts_ast.js`는 `FunctionDeclaration` 노드만 세므로 파일을 나누지 않아도 F1을 충족합니다.
+
+## License scope
+
+Only new copyrightable contributions by park-jun-woo to this fork, to the extent separable from upstream work, are covered by [MITNC-1.1](LICENSE-MITNC). The upstream project retains its [MIT license](LICENSE). Earlier grants remain in effect.
